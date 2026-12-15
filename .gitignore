@@ -1,0 +1,41 @@
+# Зависимости
+node_modules/
+.pnpm-store/
+
+# Сборка Next.js
+.next/
+out/
+build/
+dist/
+
+# Секреты и окружения (в репозитории — только .env.example без значений)
+.env
+.env.*
+!.env.example
+
+# Supabase (локальный стек)
+supabase/.branches/
+supabase/.temp/
+
+# Тесты и отчёты
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# Логи
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Редакторы
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Временные файлы Office
+~$*
