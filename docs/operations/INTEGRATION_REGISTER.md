@@ -12,8 +12,8 @@
 
 | Направление | Must-have для пилота? | Кандидаты | Главный вывод | Статус |
 |---|---|---|---|---|
-| Хостинг и база | Да | VPS у провайдеров РК; Yandex Cloud (регион Казахстан); Supabase Cloud (только за рубежом) | См. [ADR-001](../architecture/ADR-001-hosting.md) | PROPOSED |
-| SMS (OTP) | Да | Mobizon (РК); Unimatrix (зарубежный); SMSC.kz, SMS Traffic — цен не получено | Местный провайдер предпочтительнее из-за ст. 12 закона о персональных данных | PROPOSED |
+| Хостинг и база | Да | VPS у провайдеров РК; Yandex Cloud (регион Казахстан); Supabase Cloud (только за рубежом) | См. [ADR-001](../architecture/ADR-001-hosting.md) | APPROVED: только РК (D-016); провайдер — OPEN |
+| SMS (OTP) | Да | Mobizon (РК); Unimatrix (зарубежный); SMSC.kz, SMS Traffic — цен не получено | Местный провайдер предпочтительнее из-за ст. 12 закона о персональных данных | APPROVED: местный, кандидат Mobizon (D-017) |
 | Онлайн-оплата | Нет (P1, D-010) | Halyk ePay, TipTop Pay, AirbaPay, ioka, Freedom Pay, Kaspi | Сплит для маркетплейсов заявлен у Halyk ePay, TipTop Pay, AirbaPay. Официального API Kaspi для сайтов не найдено | OPEN |
 | Email | Да (уведомления) | — | Не исследовано | NOT_RUN |
 | Карты и геокодер | Да (адреса Актобе) | — | Не исследовано | NOT_RUN |
