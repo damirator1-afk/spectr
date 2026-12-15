@@ -25,7 +25,7 @@
 | Документ | Раздел ТЗ | Зависит от | Статус |
 |---|---|---|---|
 | docs/product/INTERVIEW_GUIDE.md | 33.2 | — | готов |
-| docs/product/COMPETITIVE_ANALYSIS.md | 30, 33.1 | — | не начат |
+| docs/product/COMPETITIVE_ANALYSIS.md | 30, 33.1 | — | в работе (v0.1: Naimi.kz, UWork.kz, Jondey, Profi, Kaspi Объявления, OLX, 2ГИС, зарубежные модели) |
 | docs/product/MARKET_RESEARCH.md | 33.1 | — | не начат; предложение объединить с MARKET_SIZING |
 | docs/product/MARKET_SIZING.md | 33.1 | MARKET_RESEARCH | не начат |
 | docs/product/HYPOTHESIS_REGISTER.md | 33.2 | INTERVIEW_GUIDE | не начат |

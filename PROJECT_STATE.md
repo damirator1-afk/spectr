@@ -22,7 +22,7 @@ Gate G0 не пройден.
 | Сессия | Задача | С какого числа |
 |---|---|---|
 | Claude (сессия Марата) | Исследование блокеров — v0.1 готова; дальше: email, карты, мониторинг, цены хостинга, непроверенные законы (те же три документа) | 2026-12-15 |
-| Claude (сессия Дамира) | Конкурентный анализ: Naimi.kz, Jondey, UWork.kz, 2GIS, зарубежные сервисы → docs/product/COMPETITIVE_ANALYSIS.md | 2026-12-15 |
+| Claude (сессия Дамира) | Конкурентный анализ — v0.1 готова; дальше: закрыть пункты «Что не проверено» (COMPETITIVE_ANALYSIS.md, раздел 6) | 2026-12-15 |
 
 ## Сделано
 
@@ -35,6 +35,8 @@ Gate G0 не пройден.
   - `docs/security/COMPLIANCE_REGISTER.md` — 16 требований (CR-01…CR-16) из четырёх законов, прочитанных на adilet.zan.kz; список непроверенного; вопросы юристу.
   - `docs/operations/INTEGRATION_REGISTER.md` — хостинг, SMS, онлайн-оплата по официальным страницам.
   - `docs/architecture/ADR-001-hosting.md` — черновик: Supabase Cloud без региона в РК; рекомендация — Supabase в Docker у провайдера в РК или в Yandex Cloud kz1.
+
+- Конкурентный анализ v0.1 (2026-12-15): `docs/product/COMPETITIVE_ANALYSIS.md` — Naimi.kz, UWork.kz, Jondey, Profi, Kaspi Объявления, OLX, 2ГИС; зарубежные модели монетизации (Thumbtack, Angi, TaskRabbit, Профи.ру); 6 выводов для продукта (PROPOSED) и список непроверенного.
 
 ## Команды и результаты
 
