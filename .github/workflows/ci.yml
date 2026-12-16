@@ -85,8 +85,10 @@ jobs:
       - name: Применение всех миграций с пустой базы
         run: npx supabase db reset --no-seed
 
+      # Проверяем только свои схемы: функции самого PostGIS в схеме extensions
+      # линтер считает ошибочными, но это не наш код (прогон CI #1).
       - name: Проверка функций и схемы
-        run: npx supabase db lint --level warning --fail-on error
+        run: npx supabase db lint --schema public --level warning --fail-on error
 
       - name: PostGIS установлен
         run: |
