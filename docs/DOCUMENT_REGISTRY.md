@@ -34,6 +34,7 @@
 | docs/operations/INTEGRATION_REGISTER.md | 38 | — | в работе (v0.1: хостинг, SMS, платежи; email, карты, мониторинг — не начаты) |
 | docs/operations/VENDOR_COMPARISON.md | 38 | INTEGRATION_REGISTER | ведётся внутри INTEGRATION_REGISTER |
 | docs/architecture/ADR-001-hosting.md | 19.1 | INTEGRATION_REGISTER, COMPLIANCE_REGISTER | в работе (черновик) |
+| docs/architecture/ADR-002-technical-skeleton.md | 19, 29.1 | D-020 | готов |
 | docs/security/COMPLIANCE_REGISTER.md | 24.1 | — | в работе (v0.1: персональные данные, Цифровой кодекс, платежи, электронная торговля) |
 | docs/operations/COST_MODEL.md | 38 | ADR-001 | не начат |
 | docs/commercial/FINANCIAL_MODEL.xlsx | 34.1 | MARKET_SIZING, COST_MODEL; закрытый репозиторий (D-015) | не начат |

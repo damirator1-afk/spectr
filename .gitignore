@@ -39,3 +39,15 @@ Thumbs.db
 
 # Временные файлы Office
 ~$*
+
+# Next.js / TypeScript
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+*.pem
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/

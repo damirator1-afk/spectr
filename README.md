@@ -26,6 +26,7 @@
 | [docs/DOCUMENT_REGISTRY.md](docs/DOCUMENT_REGISTRY.md) | Все документы, которые требует ТЗ: когда и после чего их делать |
 | [docs/product/INTERVIEW_GUIDE.md](docs/product/INTERVIEW_GUIDE.md) | Сценарий интервью с клиентами, мастерами и B2B (ru/kk) |
 | [docs/source/](docs/source/) | ТЗ: v2.0 — действующее, v1.0 — для истории |
+| `src/`, `tests/`, `supabase/` | Код технического каркаса, тесты, конфигурация и миграции базы |
 | [CHANGELOG.md](CHANGELOG.md) | История изменений |
 | [CLAUDE.md](CLAUDE.md) | Правила работы для Claude |
 
@@ -33,4 +34,19 @@
 
 ## Запуск
 
-Запускать пока нечего. Инструкции появятся вместе с первым кодом (этап 5).
+Сейчас в репозитории — **технический каркас без бизнес-логики** (D-020): пустая страница на русском и казахском, локальная база, автоматические проверки. Подробности решений — в [docs/architecture/ADR-002-technical-skeleton.md](docs/architecture/ADR-002-technical-skeleton.md).
+
+**Что нужно на компьютере:** Node.js 24 (LTS) и, для базы данных, Docker Desktop.
+
+```bash
+npm ci              # установить зависимости из package-lock.json
+npm run dev         # приложение на http://localhost:3000 (откроется /ru)
+npm run check       # линтер, проверка типов, модульные тесты, сборка
+npx playwright install chromium   # один раз: браузер для сквозных тестов
+npm run test:e2e    # сквозные тесты (после npm run build)
+npm run db:start    # локальный Supabase в Docker (только тестовые данные)
+npm run db:reset    # применить все миграции с нуля
+npm run db:stop     # остановить базу
+```
+
+Все проверки автоматически запускаются на GitHub при каждой отправке (`.github/workflows/ci.yml`).
