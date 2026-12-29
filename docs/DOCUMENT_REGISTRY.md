@@ -1,6 +1,6 @@
 # Реестр документов проекта
 
-> **С 2026-12-29 направление сменилось (D-021).** Главный документ — [ТЗ v3.0](source/SPEC_v3.0.md) (утверждено), за ним — [архитектура](architecture/ARCHITECTURE.md) (ждёт утверждения). Список ниже составлен для маркетплейса услуг: действуют только строки с пометкой «v3.0».
+> **С 2026-12-29 направление сменилось (D-021).** Главный документ — [ТЗ v3.0](source/SPEC_v3.0.md) (утверждено), за ним — [архитектура](architecture/ARCHITECTURE.md) (утверждена). Список ниже составлен для маркетплейса услуг: действуют только строки с пометкой «v3.0».
 
 ТЗ v2.0 требует больше 60 документов. Все сразу не создаём (ТЗ 43.1): каждый документ делается тогда, когда он нужен для следующего решения или gate. Здесь — полный список, порядок и зависимости.
 
@@ -50,9 +50,9 @@
 |---|---|---|---|
 | docs/product/PRODUCT_VISION.md | 30 | DISCOVERY_REPORT | не начат |
 | docs/product/PRD.md | 30 | PRODUCT_VISION, решения по P0 | не начат |
-| docs/architecture/ARCHITECTURE.md (с состояниями заказа) | v3.0 | — | готов, ждёт утверждения |
-| docs/architecture/schema-draft/ (таблицы, права, функции, проверки) | v3.0 | ARCHITECTURE | готов, ждёт утверждения; заменяет ERD.md, DATABASE_SCHEMA.md и API_SPECIFICATION.md |
-| docs/security/SECURITY.md (модель угроз, права, карта данных) | v3.0 | ARCHITECTURE, COMPLIANCE_REGISTER | готов, ждёт утверждения |
+| docs/architecture/ARCHITECTURE.md (с состояниями заказа) | v3.0 | — | утверждён (D-035) |
+| docs/architecture/schema-draft/ (таблицы, права, функции, проверки) | v3.0 | ARCHITECTURE | утверждён (D-035); заменяет ERD.md, DATABASE_SCHEMA.md и API_SPECIFICATION.md |
+| docs/security/SECURITY.md (модель угроз, права, карта данных) | v3.0 | ARCHITECTURE, COMPLIANCE_REGISTER | утверждён (D-035) |
 | docs/architecture/LOCALIZATION.md | 18.4 | PRD | не начат |
 | docs/architecture/PAYMENT_ARCHITECTURE.md | 14 | Q-008 | не начат |
 
