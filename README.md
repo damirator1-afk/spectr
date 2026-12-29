@@ -19,7 +19,7 @@
 | Файл | Что внутри |
 |---|---|
 | [docs/product/CONCEPT_B2B_ORDERS.md](docs/product/CONCEPT_B2B_ORDERS.md) | **Концепция нового продукта — начинать отсюда** |
-| [docs/source/SPEC_v3.0.md](docs/source/SPEC_v3.0.md) | ТЗ v3.0 — черновик, ждёт утверждения |
+| [docs/source/SPEC_v3.0.md](docs/source/SPEC_v3.0.md) | ТЗ v3.0 — действующее |
 | [PROJECT_STATE.md](PROJECT_STATE.md) | Текущее состояние, следующие задачи, блокеры |
 | [DECISIONS.md](DECISIONS.md) | Журнал решений: что решено, кем и когда |
 | [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) | Вопросы, которые должны решить владельцы |
@@ -27,7 +27,7 @@
 | [REQUIREMENTS_TRACEABILITY.md](REQUIREMENTS_TRACEABILITY.md) | Реестр требований из ТЗ и найденные противоречия |
 | [docs/DOCUMENT_REGISTRY.md](docs/DOCUMENT_REGISTRY.md) | Все документы, которые требует ТЗ: когда и после чего их делать |
 | [docs/product/INTERVIEW_GUIDE.md](docs/product/INTERVIEW_GUIDE.md) | Сценарий интервью с клиентами, мастерами и B2B (ru/kk) |
-| [docs/source/](docs/source/) | ТЗ: v3.0 — новое, черновик; v2.0 — правила безопасности и порядка работы; v1.0 — для истории |
+| [docs/source/](docs/source/) | ТЗ: v3.0 — действующее; v2.0 — правила безопасности и порядка работы; v1.0 — для истории |
 | `src/`, `tests/`, `supabase/` | Код технического каркаса, тесты, конфигурация и миграции базы |
 | [CHANGELOG.md](CHANGELOG.md) | История изменений |
 | [CLAUDE.md](CLAUDE.md) | Правила работы для Claude |
