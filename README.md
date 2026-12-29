@@ -10,7 +10,7 @@
 
 ## Статус
 
-**Этап 1 — Discovery, шаг 1 из 2.** Кода приложения пока нет. Его не пишем, пока владельцы (Дамир и Марат) не утвердят архитектуру и не будут пройдены проверки G0/G1 (ТЗ, раздел 41).
+**Архитектура готова и ждёт утверждения (G1).** Кода приложения пока нет, есть только технический каркас. Разработка начнётся после согласия владельцев (Дамира или Марата).
 
 Где мы сейчас и что дальше — в [PROJECT_STATE.md](PROJECT_STATE.md).
 
@@ -20,6 +20,8 @@
 |---|---|
 | [docs/product/CONCEPT_B2B_ORDERS.md](docs/product/CONCEPT_B2B_ORDERS.md) | **Концепция нового продукта — начинать отсюда** |
 | [docs/source/SPEC_v3.0.md](docs/source/SPEC_v3.0.md) | ТЗ v3.0 — действующее |
+| [docs/architecture/ARCHITECTURE.md](docs/architecture/ARCHITECTURE.md) | Как устроена система |
+| [docs/security/SECURITY.md](docs/security/SECURITY.md) | Угрозы, защита, карта данных |
 | [PROJECT_STATE.md](PROJECT_STATE.md) | Текущее состояние, следующие задачи, блокеры |
 | [DECISIONS.md](DECISIONS.md) | Журнал решений: что решено, кем и когда |
 | [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) | Вопросы, которые должны решить владельцы |

@@ -94,3 +94,12 @@ jobs:
         run: |
           npx supabase db query "select extversion from pg_extension where extname = 'postgis'" --output-format json | tee /tmp/postgis.json
           grep -q extversion /tmp/postgis.json
+
+      # Черновик схемы из docs/architecture: проверяется в отдельной базе того же сервера,
+      # пока архитектура не утверждена и таблиц нет в миграциях (D-020, D-035).
+      - name: Черновик схемы — сценарии приёмки
+        run: |
+          npm install --no-save --no-audit --no-fund pg@8
+          node --test docs/architecture/schema-draft/check.mjs
+        env:
+          DATABASE_URL: postgres://postgres:postgres@127.0.0.1:54322/postgres
